@@ -1,6 +1,6 @@
 - 👋 Hi, I’m Julian West
-- 👀 I’m interested in Knowledge Representation, Machine Learning/Neurocomputing, Systems Biology
-- 💞️ I’m looking to collaborate on the "Life123" Systems-Biology project and the BrainAnnex graph-database technology stack
+- 👀 I’m interested in Knowledge Representation, Systems Biology, Dynamical Systems, Machine Learning/Neurocomputing, 
+- 💞️ I’m looking to collaborate on the "Life123" Systems-Biology project or the BrainAnnex graph-database technology stack
 - 📫 How to reach me: LinkedIn https://www.linkedin.com/in/julian-%F0%9F%A7%AC-west-059997185/
 
 <!---
